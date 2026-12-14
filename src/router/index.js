@@ -24,6 +24,11 @@ const routes = [
         path: '/generateDdp',
         name: 'generateDdp',
         component: () => import('@/views/generate/ddp.vue')
+      },
+      {
+        path: '/transposition',
+        name: 'transposition',
+        component: () => import('@/views/other/transposition.vue')
       }
     ]
   }

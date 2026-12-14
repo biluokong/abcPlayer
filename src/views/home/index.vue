@@ -38,6 +38,10 @@ function handleSelect(key) {
           <template #title>生成其它谱</template>
           <el-menu-item index="generateDdp">🕳️洞洞谱</el-menu-item>
         </el-sub-menu>
+        <el-sub-menu index="other">
+          <template #title>其它</template>
+          <el-menu-item index="transposition">番茄简谱移调</el-menu-item>
+        </el-sub-menu>
         <!--捐赠-->
         <div class="donate-menu-item" @mouseenter="showDonateImage = true" @mouseleave="showDonateImage = false">
           <el-menu-item index="donate">💖捐赠</el-menu-item>

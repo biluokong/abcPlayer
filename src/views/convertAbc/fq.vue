@@ -36,7 +36,7 @@ function handleCopy() {
       <!-- 左侧：番茄简谱编辑 -->
       <div class="panel left-panel">
         <div class="panel-header">
-          <span class="panel-title">番茄简谱编辑器</span>
+          <span class="panel-title">番茄简谱文本</span>
           <div class="buttons">
             <el-button size="small" type="success" @click="convert">
               转换
